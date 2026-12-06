@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments for testing
+venv/
+.venv
+
+# Teacher IDE settings
+.vscode/        # Ms. Rodriguez uses VS Code
+.idea/          # Mr. Chen uses PyCharm
+
+# Local development & testing
+instance/
+.pytest_cache/
+.coverage       # Test coverage reports
+htmlcov/
+
+# Staff computer files
+.DS_Store       # For teachers with Macs
+Thumbs.db       # For teachers with Windows
